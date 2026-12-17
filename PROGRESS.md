@@ -15,6 +15,11 @@
 ### Topic
 - Linkedlist searching 
 
+## December 17, 2026
+
+### Topic
+- add gitignore and cleanup
+
 ### Development Setup
 - OS: Kali Linux
 - Editor: Vim
