@@ -20,6 +20,11 @@
 ### Topic
 - add gitignore and cleanup
 
+## December  19, 2026
+
+### Topic
+- add stack using array
+
 ### Development Setup
 - OS: Kali Linux
 - Editor: Vim
